@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contact</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>Contact</h1>
+        <div class="menu">
+            <a href="index.html"><button>Catalogue</button></a>
+            <a href="about.html"><button>About</button></a>
+            <button disabled="true">Contact</button>
+        </div>
+        
+        <br>
+        <p style="text-align:center">
+            Have questions or concerns? Use this form to communicate with us.
+        </p>
+        <div>
+            <form method="GET" style="padding: 0vw 16vw 0vw">
+                <div id="contact-form">
+                    <div>
+                        <!-- Input help from Mozilla Developer Network: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input -->
+                        <label for="username">Username</label>
+                        <input type="text" name="username" required />
+                        <br>
+                        
+                        <label for="password">Password</label>
+                        <input type="password" name="password" required />
+                        <br>
+                        <br>
+        
+                        <fieldset>
+                            <legend>Contact Information</legend>
+                            <label for="fname">First Name</label>
+                            <input type="text" name="fname" required />
+                            <br>
+            
+                            <label for="lname">Last Name</label>
+                            <input type="text" name="lname" required />
+                            <br>
+            
+                            <label for="email">Email Address</label>
+                            <input type="email" name="email" required />
+
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" name="phone" />
+                        </fieldset>
+                        <br>
+                        <br>
+                        
+                        <fieldset>
+                            <legend>Address</legend>
+                            <label for="address">Street Address</label>
+                            <input type="text" name="address" required />
+                            <br>
+        
+                            <label for="city">City</label>
+                            <input type="text" name="city" required />
+                            <br>
+        
+                            <label for="state">State</label>
+                            <!-- State list provided by jacurtis from GitHub: https://gist.github.com/jacurtis/b3733827b9fecc004139c7f045b9dca3 -->
+                            <select name="state" required>
+                                <!-- Initial null field from Stack Overflow: https://stackoverflow.com/questions/8605516/set-the-select-option-as-blank-as-default-in-html-select-element -->
+                                <option disabled selected value> -- select an option -- </option>
+                                <option value="AL">Alabama</option>
+                                <option value="AK">Alaska</option>
+                                <option value="AZ">Arizona</option>
+                                <option value="AR">Arkansas</option>
+                                <option value="CA">California</option>
+                                <option value="CO">Colorado</option>
+                                <option value="CT">Connecticut</option>
+                                <option value="DE">Delaware</option>
+                                <option value="DC">District Of Columbia</option>
+                                <option value="FL">Florida</option>
+                                <option value="GA">Georgia</option>
+                                <option value="HI">Hawaii</option>
+                                <option value="ID">Idaho</option>
+                                <option value="IL">Illinois</option>
+                                <option value="IN">Indiana</option>
+                                <option value="IA">Iowa</option>
+                                <option value="KS">Kansas</option>
+                                <option value="KY">Kentucky</option>
+                                <option value="LA">Louisiana</option>
+                                <option value="ME">Maine</option>
+                                <option value="MD">Maryland</option>
+                                <option value="MA">Massachusetts</option>
+                                <option value="MI">Michigan</option>
+                                <option value="MN">Minnesota</option>
+                                <option value="MS">Mississippi</option>
+                                <option value="MO">Missouri</option>
+                                <option value="MT">Montana</option>
+                                <option value="NE">Nebraska</option>
+                                <option value="NV">Nevada</option>
+                                <option value="NH">New Hampshire</option>
+                                <option value="NJ">New Jersey</option>
+                                <option value="NM">New Mexico</option>
+                                <option value="NY">New York</option>
+                                <option value="NC">North Carolina</option>
+                                <option value="ND">North Dakota</option>
+                                <option value="OH">Ohio</option>
+                                <option value="OK">Oklahoma</option>
+                                <option value="OR">Oregon</option>
+                                <option value="PA">Pennsylvania</option>
+                                <option value="RI">Rhode Island</option>
+                                <option value="SC">South Carolina</option>
+                                <option value="SD">South Dakota</option>
+                                <option value="TN">Tennessee</option>
+                                <option value="TX">Texas</option>
+                                <option value="UT">Utah</option>
+                                <option value="VT">Vermont</option>
+                                <option value="VA">Virginia</option>
+                                <option value="WA">Washington</option>
+                                <option value="WV">West Virginia</option>
+                                <option value="WI">Wisconsin</option>
+                                <option value="WY">Wyoming</option>
+                            </select>
+                            <br>
+        
+                            <label for="zipcode">ZipCode</label>
+                            <input type="text" name="zipcode" required />
+                        </fieldset>
+                    </div>
+                    <div>
+                        <label for="topic">Topic</label>
+                        <input type="text" name="topic" style="width:99%"/>
+
+                        <!-- Textarea from W3Schools: https://www.w3schools.com/tags/tag_textarea.asp -->
+                        <label for="message">Message</label>
+                        <textarea name="message" rows="10" cols="80" style="font-family:'Times New Roman', Times, serif"></textarea>
+                        <br>
+                        <br>
+
+                        <label for="materials">Materials</label>
+                        <input type="file" name="materials" />
+                    </div>
+                </div>
+                <br>
+
+                <div style="text-align:center">
+                    <input type="submit" value="Submit" />
+                </div>
+            </form>
+        </div>
+        <br>
+
+        <footer>
+            <p>
+                Benji Kallen
+                <br>
+                CSC 317 - Intro to Web Development
+                <br>
+                Professor Andrew Scott
+            </p>
+        </footer>
+    </body>
+</html>

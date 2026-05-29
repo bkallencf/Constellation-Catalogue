@@ -1,0 +1,10 @@
+node_modules
+.env
+.VSCode
+.DS_Store
+*.pem
+*.key
+*.crt
+__pycache__
+package-lock.json
+package.json
